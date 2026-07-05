@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+         body{
+            background: linear-gradient(135deg,#0f172a,#1e3a8a,#312e81);
+        }
+    </style>
+</head>
+<body>
+    <header class="bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white">
+        <nav class="mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold">My Portfolio</h1>
+            <ul class="flex space-x-6">
+                <li><a href="#home" class="hover:text-blue-600">Home</a></li>
+                <li><a href="#about" class="hover:text-blue-600">About</a></li>
+                <li><a href="#projects" class="hover:text-blue-600">Projects</a></li>
+                <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="flex flex-col items-center bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white">
+        <!-- Avtar -->
+        <div class="w-40 h-40 mt-8 rounded-full flex justify-center border-4 border-blue-300 overflow-hidden">
+            <img src="images/avtar.jpg" class="w-40 h-40"/>
+        </div>
+        <!-- Content -->
+        <div class="text-center mt-4">
+            <h2 class="text-3xl font-bold">Arshdeep Kaur</h2>
+            <p class="italic mt-1">Cybersecurity Enthusiast & Web Developer</p> 
+            <p class="mt-3">B.Tech CSE (Cybersecurity) Student | Passionate about building secure and beautiful web experiences</p> 
+            <p class="italic">"Turning coffee into code ☕💻"</p>
+            <br>
+            <!-- <button class="mt-4 mb-2 px-6 py-2 bg-blue-500 rounded-full border-2 border-black hover:bg-blue-800">Download Resume</button> <br> -->
+            <a href="resume.pdf"
+            class="mt-3 mb-2 border border-cyan-500 text-cyan-400 px-8 py-3 rounded-full hover:bg-cyan-500 hover:text-white transition">Download Resume</a>
+            <br> <br>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="p-4 bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white">
+        <h2 class="text-3xl font-bold mt-4">About Me</h2>
+        <p class="mt-3">I'm <span class="italic font-semibold">Arshdeep Kaur</span>, a passionate tech enthusiast currently pursuing my <span class="italic font-semibold">Bachelor's in Computer Science Engineering</span> with a specialization in <span class="italic font-semibold">Cybersecurity</span>. While I'm deeply interested in Cyber Security and digital security, I'm also exploring the creative world of web development.</p>
+        <p class="mt-2">I enjoy building clean, responsive websites and learning new technologies that help bridge the gap between design and secure functionality. My goal is to become a skilled cybersecurity engineer and full-stack developer capable of building secure, scalable, and user-friendly applications.</p>
+        <div>
+            <div class="mt-2 p-5">
+                <h2 class="text-xl font-semibold mb-4">Skills</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+                    <span class="bg-blue-100 text-blue-800 px-5 py-3 rounded-full text-center">HTML</span>
+                    <span class="bg-blue-100 text-blue-800 px-5 py-3 rounded-full text-center">CSS</span>
+                    <span class="bg-blue-100 text-blue-800 px-5 py-3 rounded-full text-center">Tailwind CSS</span>
+                    <span class="bg-blue-100 text-blue-800 px-5 py-3 rounded-full text-center">JavaScript</span>
+                    <span class="bg-blue-100 text-blue-800 px-5 py-3 rounded-full text-center">Python</span>
+                    <span class="bg-blue-100 text-blue-800 px-5 py-3 rounded-full text-center">Fundamentals of Cybersecurity</span>
+                    <span class="bg-blue-100 text-blue-800 px-5 py-3 rounded-full text-center">C++</span>
+                    <span class="bg-blue-100 text-blue-800 px-5 py-3 rounded-full text-center">C</span>
+                </div>
+            </div>
+        </div>
+        <div class="mt-2 p-5">
+            <h2 class="text-xl font-semibold">Education</h2>
+            <ul class="p-4">
+                <li>->High School: Punjab International Public School</li>
+                <li>->B.Tech CSE in CyberSecurity: CGC University, Mohali</li>
+            </ul>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section id="projects" class="bg-gray-200 p-4 bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white">
+        <h2 class="text-3xl font-bold mt-4 mb-4">Projects</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- Phishing URL Detector -->
+            <div class="bg-black rounded-xl overflow-hidden shadow-lg border-2 border-white hover:shadow-2xl hover:shadow-2xl hover:scale-105 transition duration-300">
+                <img src="images/phishing-detector.png"
+                alt="Phishing URL Detector"
+                class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold mb-2 text-blue-700">Phishing URL Detector</h3>
+                    <p class="text-white mb-4">A cybersecurity web application analyzes URLs and detects whether they are safe or potential phishing websites using rule-based detection techniques.</p>
+                    <div class="mb-4">
+                        <h4 class="text-blue-700 font-semibold mb-2">Features</h4>
+                        <ul class="list-disc list-inside text-sm text-white space-y-1">
+                            <li>URL Validation</li>
+                            <li>Rule-Based Phishing Detection</li>
+                            <li>Risk Score Meter (0–100%)</li>
+                            <li>Safe / Suspicious Classification</li>
+                            <li>Scan History Tracking</li>
+                            <li>Downloadable PDF Reports</li>
+                            <li>Dashboard Statistics</li>
+                            <li>Responsive Dark UI</li>
+                        </ul>
+                    </div>
+                    <div class="mb-4">
+                        <span class="inline-block bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                            HTML
+                        </span>
+                        <span class="inline-block bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                            CSS
+                        </span>
+                        <span class="inline-block bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                            JavaScript
+                        </span>
+                        <span class="inline-block bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                            Python
+                        </span>
+                        <span class="inline-block bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                            Flask
+                        </span>
+                        <span class="inline-block bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full">
+                            ReportLab
+                        </span>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <a href="https://github.com/arshdeep-123-dev/phishing-url-detector"
+                        class="text-blue-600 font-semibold hover:underline">
+                        GitHub
+                        </a>
+                        <a href="https://phishing-url-detector-zexz.onrender.com/" class="text-green-600 font-semibold hover:underline">
+                        Live Demo
+                        </a> 
+                    </div> 
+                </div> 
+            </div>
+            
+            <!-- Amazon Clone -->
+            <div class="bg-black rounded-xl overflow-hidden shadow-lg border-2 border-white hover:shadow-2xl hover:scale-105 transition duration-300"> 
+            <img src="images/Amazon-clone.png" alt="Amazon Clone" class="w-full h-48 object-cover">
+            <div class="p-6">
+                <h3 class="text-2xl font-bold mb-2 text-blue-700">
+                    Amazon Clone
+                </h3>
+                <p class="text-white mb-4">
+                    A fully responsive Amazon-inspired e-commerce website that replicates the user interface and shopping experience. The project features product listings, a shopping cart, user authentication, and a clean responsive design.
+                </p>
+                <div class="mb-4">
+                    <h4 class="text-blue-700 font-semibold mb-2">
+                        Features
+                    </h4>
+                    <ul class="list-disc list-inside text-sm text-white space-y-1">
+                        <li>Responsive Homepage</li>
+                        <li>Product Listing</li>
+                        <li>Shopping Cart</li>
+                        <li>Add & Remove Items</li>
+                        <li>Product Search</li>
+                        <li>Modern UI Design</li>
+                        <li>Responsive Layout</li>
+                    </ul>
+                </div>
+                <div class="mb-4">
+                    <span class="inline-block bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        HTML
+                    </span>
+                    <span class="inline-block bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        CSS
+                    </span>
+
+                </div>
+                <div class="flex gap-4">
+                    <a href="https://github.com/arshdeep-123-dev/amazon-clone"
+                    class="text-blue-600 font-semibold hover:underline">
+                        GitHub
+                    </a>
+                    <!-- <a href="#"
+                    class="text-green-600 font-semibold hover:underline">
+                        Live Demo
+                    </a> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- To-Do List App -->
+        <div class="bg-black rounded-xl overflow-hidden shadow-lg border-2 border-white hover:shadow-2xl hover:scale-105 transition duration-300">
+            <img src="images/to-do-list.png" alt="To-Do List App" class="w-full h-48 object-cover">
+            <div class="p-6">
+                <h3 class="text-2xl font-bold mb-2 text-blue-700">
+                    To-Do List App
+                </h3>
+                <p class="text-white mb-4">
+                    A responsive task management application that helps users organize their daily activities. Users can add, edit, delete, and mark tasks as completed, with data stored using the browser's Local Storage.
+                </p>
+                <div class="mb-4">
+                    <h4 class="text-blue-700 font-semibold mb-2">
+                        Features
+                    </h4>
+                    <ul class="list-disc list-inside text-sm text-white space-y-1">
+                        <li>Add New Tasks</li>
+                        <li>Edit Existing Tasks</li>
+                        <li>Delete Tasks</li>
+                        <li>Mark Tasks as Completed</li>
+                        <li>Local Storage Support</li>
+                        <li>Responsive User Interface</li>
+                        <li>Simple & Clean Design</li>
+                    </ul>
+                </div>
+                <div class="mb-4">
+                    <span class="inline-block bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        HTML
+                    </span>
+                    <span class="inline-block bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        CSS
+                    </span>
+                    <span class="inline-block bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full">
+                        JavaScript
+                    </span>
+                </div>
+                <div class="flex gap-4">
+                    <a href="https://github.com/arshdeep-123-dev/to-do-list"
+                    class="text-blue-600 font-semibold hover:underline">
+                        GitHub
+                    </a>
+                    <!-- <a href="https://your-live-demo-link"
+                    class="text-green-600 font-semibold hover:underline">
+                        Live Demo
+                    </a> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Rock Paper Scissors Game Card -->
+        <div class="bg-black rounded-xl overflow-hidden shadow-lg border-2 border-white hover:shadow-2xl hover:scale-105 transition duration-300">
+            <img src="images/rock-pper-szr.png" alt="Rock Paper Scissors Game" class="w-full h-48 object-cover">
+            <div class="p-6">
+                <h3 class="text-2xl font-bold mb-2 text-blue-700">
+                    Rock Paper Scissors Game
+                </h3>
+                <p class="text-white mb-4">
+                    A simple interactive game built using HTML, CSS, and JavaScript where users play against the computer. The computer randomly selects rock, paper, or scissors, and the winner is decided based on classic game rules.
+                </p>
+                <div class="mb-4">
+                    <h4 class="text-blue-700 font-semibold mb-2">
+                        Features
+                    </h4>
+                    <ul class="list-disc list-inside text-sm text-white space-y-1">
+                        <li>User vs Computer Gameplay</li>
+                        <li>Random Computer Choice Generation</li>
+                        <li>Instant Win / Lose / Draw Result</li>
+                        <li>Interactive Button-Based UI</li>
+                        <li>Real-time Result Display</li>
+                        <li>Responsive Design</li>
+                        <li>Simple Game Logic using JavaScript</li>
+                    </ul>
+                </div>
+                <div class="mb-4">
+                    <span class="inline-block bg-purple-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        HTML
+                    </span>
+                    <span class="inline-block bg-purple-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        CSS
+                    </span>
+                    <span class="inline-block bg-purple-100 text-blue-700 text-xs px-3 py-1 rounded-full">
+                        JavaScript
+                    </span>
+                </div>
+                <div class="flex gap-4">
+                    <a href="https://github.com/arshdeep-123-dev/rock-pper-szr"
+                    class="text-purple-400 font-semibold hover:underline">
+                        GitHub
+                    </a>
+                    <!-- <a href="https://your-live-demo-link"
+                    class="text-green-600 font-semibold hover:underline">
+                        Live Demo
+                    </a> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- QR Code Generator -->
+        <div class="bg-black rounded-xl overflow-hidden shadow-lg border-2 border-white hover:shadow-2xl hover:scale-105 transition duration-300">
+            <img src="images/qr-code-generator.png" alt="QR Code Generator App" class="w-full h-48 object-cover">
+            <div class="p-6">
+                <h3 class="text-2xl font-bold mb-2 text-blue-700">
+                    QR Code Generator App
+                </h3>
+                <p class="text-white mb-4">
+                    A web-based QR Code Generator that allows users to input any URL or text and instantly generate a QR code using an external API. The generated QR can be scanned to quickly access the embedded information.
+                </p>
+                <div class="mb-4">
+                    <h4 class="text-blue-700 font-semibold mb-2">
+                        Features
+                    </h4>
+                    <ul class="list-disc list-inside text-sm text-white space-y-1">
+                        <li>Generate QR Code from URL or Text</li>
+                        <li>API-based QR Code Generation</li>
+                        <li>Instant Preview of QR Code</li>
+                        <li>Download QR Code Image</li>
+                        <li>Simple and Clean UI</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="mb-4">
+                    <span class="inline-block bg-purple-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        HTML
+                    </span>
+                    <span class="inline-block bg-purple-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        CSS
+                    </span>
+                    <span class="inline-block bg-purple-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        JavaScript
+                    </span>
+                    <span class="inline-block bg-purple-100 text-blue-700 text-xs px-3 py-1 rounded-full">
+                        API Integration
+                    </span>
+                </div>
+                <div class="flex gap-4">
+                    <a href="https://github.com/arshdeep-123-dev/qr-code-generator"
+                    class="text-purple-400 font-semibold hover:underline">
+                        GitHub
+                    </a>
+                    <!-- <a href="https://your-live-demo-link"
+                    class="text-green-600 font-semibold hover:underline">
+                        Live Demo
+                    </a> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Expense Tracker -->
+        <div class="bg-black rounded-xl overflow-hidden shadow-lg border-2 border-white hover:shadow-2xl hover:scale-105 transition duration-300">
+            <img src="images/expense-tracker.png" alt="Expense Tracker App" class="w-full h-48 object-cover">
+            <div class="p-6">
+                <h3 class="text-2xl font-bold mb-2 text-blue-700">
+                    Expense Tracker App
+                </h3>
+                <p class="text-white mb-4">
+                    A personal finance management web app that helps users track income and expenses. Users can add, delete, and monitor transactions to maintain a clear overview of their budget.
+                </p>
+                <div class="mb-4">
+                    <h4 class="text-blue-700 font-semibold mb-2">
+                        Features
+                    </h4>
+                    <ul class="list-disc list-inside text-sm text-white space-y-1">
+                        <li>Add Income and Expense Transactions</li>
+                        <li>Real-time Balance Calculation</li>
+                        <li>Transaction History List</li>
+                        <li>Delete Individual Entries</li>
+                        <li>Local Storage Support</li>
+                        <li>Clean UI with Responsive Layout</li>
+                    </ul>
+                </div>
+                <div class="mb-4">
+                    <span class="inline-block bg-purple-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        HTML
+                    </span>
+                    <span class="inline-block bg-purple-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        CSS
+                    </span>
+                    <span class="inline-block bg-purple-100 text-blue-700 text-xs px-3 py-1 rounded-full mr-2 mb-2">
+                        JavaScript
+                    </span>
+                    <span class="inline-block bg-purple-100 text-blue-700 text-xs px-3 py-1 rounded-full">
+                        Local Storage
+                    </span>
+                </div>
+                <div class="flex gap-4">
+                    <a href="https://github.com/arshdeep-123-dev/expense-tracker"
+                    class="text-purple-400 font-semibold hover:underline">
+                        GitHub
+                    </a>
+                    <!-- <a href="https://your-live-demo-link"
+                    class="text-green-600 font-semibold hover:underline">
+                        Live Demo
+                    </a> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="p-8">
+        <h2 class="text-3xl font-bold text-center mb-8">Contact Us</h2>
+        <div class="max-w-md mx-auto">
+            <!-- u can add in form tag class="space-y-4" or add in each div class as class="mb-4" -->
+            <form class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                    <input class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-800 focus:border" placeholder="Your Name" type="text"/>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                    <input class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-800 focus:border" placeholder="sample@gmail.com" type="text"/>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                    <input class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-800 focus:border" placeholder="Enter your description" type="text"/>
+                </div>
+                <button type="submit" class="w-full py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition duration-500">
+                    Submit
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Code -->
+    <footer class="bg-gray-800 text-white p-8">
+        <div class="text-center">
+            <h3 class="text-lg font-semibold">Connect with Me</h3>
+            <div class="mt-4 space-x-4">
+                <a href="www.linkedin.com/in/arshdeep-kaur-587930312" class="text-blue-400 hover: underline">LinkedIn</a>
+                <a href="https://github.com/arshdeep-123-dev" class="text-blue-400 hover: underline">GitHub</a>
+            </div>
+            <p class="mt-4 text-sm text-gray-400">© 2024 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
